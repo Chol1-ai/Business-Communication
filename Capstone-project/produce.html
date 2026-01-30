@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Produce Listings - FreshLink Uganda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Live Produce Listings</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="farmers.html">Verified Farmers</a> |
+      <a href="produce.html" class="active">Live Produce Listings</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Add New Harvest</h2>
+    <form id="produce-form">
+      <input type="text" id="produce-name" placeholder="Item (e.g., Maize, Beans)" required><br>
+      <input type="text" id="produce-type" placeholder="Category (e.g., Grain, Vegetable)" required><br>
+      <input type="number" id="produce-tonnage" placeholder="Quantity (kg)" required><br>
+      <input type="number" id="produce-price" placeholder="Price per kg (UGX)" step="0.01" required><br>
+      <input type="text" id="produce-farmer" placeholder="Farmer Name" required><br>
+      <button type="submit" class="btn">Post Listing</button>
+    </form>
+  </section>
+
+  <section id="produce">
+    <h2>Available Harvests</h2>
+    <input type="text" id="search-produce" placeholder="Search produce...">
+    <div id="produce-list" class="card-container">
+       <!-- JavaScript will inject cards here -->
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
